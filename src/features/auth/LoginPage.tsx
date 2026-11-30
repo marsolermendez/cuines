@@ -71,7 +71,7 @@ export default function LoginPage() {
           Entrar con Google
         </button>
         {error && (
-          <p role="alert" className="mt-3 text-sm text-clay">
+          <p role="alert" className="mt-3 text-sm text-error">
             {error}
           </p>
         )}

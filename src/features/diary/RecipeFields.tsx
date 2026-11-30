@@ -24,7 +24,7 @@ export function RecipeFields({ value, onChange, titlePlaceholder, heading = true
   const set = (patch: Partial<RecipeValues>) => onChange({ ...value, ...patch })
   return (
     <section className="grid gap-4">
-      {heading && <h3 className="font-serif text-lg font-medium">Receta</h3>}
+      {heading && <h3 className="text-lg font-medium">Receta</h3>}
       <label className="grid gap-1 text-sm">
         Nombre
         <input className={inputCls} value={value.title} onChange={(e) => set({ title: e.target.value })} maxLength={120} placeholder={titlePlaceholder} />
@@ -50,7 +50,7 @@ export function RecipeSummary({ recipe, note, onChange }: { recipe: { id: string
   return (
     <div className="flex flex-wrap items-center gap-3 rounded-xl border border-line bg-paper p-4">
       <div className="min-w-0 flex-1">
-        <Link to={`/r/${recipe.id}`} className="font-serif text-lg font-medium hover:underline">
+        <Link to={`/r/${recipe.id}`} className="text-lg font-medium hover:underline">
           {recipe.title}
         </Link>
         {note && <p className="mt-0.5 text-sm text-ink-soft">{note}</p>}

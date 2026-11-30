@@ -160,7 +160,7 @@ function EntryFormBody({ existing, preset }: { existing?: Loaded; preset?: Linke
 
   return (
     <form onSubmit={publish} className="grid gap-8">
-      <h2 className="font-serif text-2xl font-medium">
+      <h2 className="text-2xl font-medium">
         {converting ? 'Cocinar ahora' : existing ? 'Editar entrada' : 'Nueva entrada'}
       </h2>
       {converting && (
@@ -193,13 +193,13 @@ function EntryFormBody({ existing, preset }: { existing?: Loaded; preset?: Linke
           <RecipeFields value={recipe} onChange={setRecipe} />
         ) : (
           <section className="grid gap-3">
-            <h3 className="font-serif text-lg font-medium">Receta</h3>
+            <h3 className="text-lg font-medium">Receta</h3>
             <RecipeSummary recipe={existing.recipes} note="Es una receta de otra persona: solo la edita quien la creó." />
           </section>
         )
       ) : (
         <section className="grid gap-4">
-          <h3 className="font-serif text-lg font-medium">Receta</h3>
+          <h3 className="text-lg font-medium">Receta</h3>
           <div className="flex gap-2" role="group" aria-label="Origen de la receta">
             <button type="button" aria-pressed={mode === 'new'} className={tab(mode === 'new')} onClick={() => setMode('new')}>
               Receta nueva
@@ -247,7 +247,7 @@ function EntryFormBody({ existing, preset }: { existing?: Loaded; preset?: Linke
           Cancelar
         </button>
         {error && (
-          <p role="alert" className="text-sm text-clay">
+          <p role="alert" className="text-sm text-error">
             {error}
           </p>
         )}

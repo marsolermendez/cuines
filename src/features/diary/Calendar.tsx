@@ -34,7 +34,7 @@ export default function Calendar({ authorId }: { authorId: string }) {
         <button className={nav} onClick={() => go(-1)} aria-label="Mes anterior">
           <ChevronLeft className="size-5" />
         </button>
-        <h3 className="font-serif text-lg font-medium" aria-live="polite">
+        <h3 className="text-lg font-medium" aria-live="polite">
           {formatMonth(month)}
         </h3>
         <button className={nav} onClick={() => go(1)} aria-label="Mes siguiente">
@@ -88,9 +88,9 @@ export default function Calendar({ authorId }: { authorId: string }) {
           <ul className="mt-2 grid gap-2">
             {byDay.get(selected)?.map((e) => (
               <li key={e.id}>
-                <Link to={`/e/${e.id}`} className="block rounded-lg border border-line bg-paper px-4 py-3 font-serif text-lg hover:border-field">
+                <Link to={`/e/${e.id}`} className="block rounded-lg border border-line bg-paper px-4 py-3 text-lg hover:border-field">
                   {e.title}
-                  {e.shared && <span className="mt-0.5 block font-sans text-xs text-ink-soft">con {e.author_display_name}</span>}
+                  {e.shared && <span className="mt-0.5 block text-xs text-ink-soft">con {e.author_display_name}</span>}
                 </Link>
               </li>
             ))}

@@ -75,7 +75,7 @@ export function PhotosField({ photos, hint }: { photos: PhotosState; hint: strin
           </li>
         )}
       </ul>
-      {photos.tooMany && <p className="mt-2 text-sm text-clay">Máximo {MAX_PHOTOS} fotos: sobraron algunas.</p>}
+      {photos.tooMany && <p className="mt-2 text-sm text-error">Máximo {MAX_PHOTOS} fotos: sobraron algunas.</p>}
     </section>
   )
 }

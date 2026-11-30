@@ -38,7 +38,7 @@ function Planned({ day }: { day: string }) {
   const sameMonth = day.slice(0, 7) === today().slice(0, 7)
   const label = formatDay(day, sameMonth ? { weekday: 'short', day: 'numeric' } : { weekday: 'short', day: 'numeric', month: 'short' }).toLowerCase()
   return (
-    <span className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs ${day < today() ? 'bg-clay/10 text-clay' : 'bg-line text-ink-soft'}`}>
+    <span className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs ${day < today() ? 'bg-error/10 text-error' : 'bg-line text-ink-soft'}`}>
       <CalendarClock className="size-3" aria-hidden="true" />
       Para el {label}
     </span>
@@ -103,7 +103,7 @@ export default function DraftsPage() {
   return (
     <div>
       <div className="flex items-center justify-between gap-3">
-        <h2 className="font-serif text-2xl font-medium">Quiero cocinar</h2>
+        <h2 className="text-2xl font-medium">Quiero cocinar</h2>
         <Link to="/draft/new" className={btnPrimary}>
           <Plus className="size-4" aria-hidden="true" />
           Añadir
@@ -113,7 +113,7 @@ export default function DraftsPage() {
 
       {drafts.length === 0 ? (
         <div className="mt-6 rounded-xl border border-dashed border-line p-8 text-center">
-          <p className="font-serif text-xl">Aún no has guardado nada</p>
+          <p className="text-xl">Aún no has guardado nada</p>
           <p className="mt-1 text-ink-soft">Guarda aquí las recetas que quieres probar y cocínalas cuando te apetezca.</p>
         </div>
       ) : (
@@ -152,7 +152,7 @@ export default function DraftsPage() {
           )}
 
           {error && (
-            <p role="alert" className="mt-4 text-sm text-clay">
+            <p role="alert" className="mt-4 text-sm text-error">
               {error}
             </p>
           )}
@@ -178,7 +178,7 @@ export default function DraftsPage() {
                         />
                       )}
                       <div className="min-w-0 flex-1">
-                        <Link to={`/draft/${d.id}`} className="font-serif text-lg font-medium hover:underline">
+                        <Link to={`/draft/${d.id}`} className="text-lg font-medium hover:underline">
                           {d.recipes?.title}
                         </Link>
                         {d.body && <p className="mt-0.5 line-clamp-2 text-sm text-ink-soft">{d.body}</p>}

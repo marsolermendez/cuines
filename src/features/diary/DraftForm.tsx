@@ -74,13 +74,13 @@ function DraftFormBody({ existing }: { existing?: Loaded }) {
 
   return (
     <form onSubmit={save} className="grid gap-8">
-      <h2 className="font-serif text-2xl font-medium">{existing ? 'Editar receta guardada' : 'Quiero cocinar'}</h2>
+      <h2 className="text-2xl font-medium">{existing ? 'Editar receta guardada' : 'Quiero cocinar'}</h2>
 
       {recipeIsMine ? (
         <RecipeFields value={recipe} onChange={setRecipe} titlePlaceholder="Kebab casero" />
       ) : (
         <section className="grid gap-3">
-          <h3 className="font-serif text-lg font-medium">Receta</h3>
+          <h3 className="text-lg font-medium">Receta</h3>
           <RecipeSummary recipe={existing.recipes} note="Es una receta de otra persona: solo la edita quien la creó." />
         </section>
       )}
@@ -117,7 +117,7 @@ function DraftFormBody({ existing }: { existing?: Loaded }) {
           Cancelar
         </button>
         {error && (
-          <p role="alert" className="text-sm text-clay">
+          <p role="alert" className="text-sm text-error">
             {error}
           </p>
         )}

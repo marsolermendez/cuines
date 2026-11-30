@@ -37,7 +37,7 @@ export default function ProfilePage({ view }: { view: 'timeline' | 'calendar' | 
       <header className="flex items-center gap-4">
         <Avatar profile={profile} className="size-16 sm:size-20" />
         <div className="min-w-0 flex-1">
-          <h2 className="font-serif text-2xl font-medium">{profile.display_name}</h2>
+          <h2 className="text-2xl font-medium">{profile.display_name}</h2>
           <p className="flex items-center gap-1 text-sm text-ink-soft">
             @{profile.username}
             {profile.is_private && <Lock className="size-3.5" aria-label="Diario privado" />}
@@ -56,7 +56,7 @@ export default function ProfilePage({ view }: { view: 'timeline' | 'calendar' | 
       ) : locked ? (
         <div className="mt-8 rounded-xl border border-dashed border-line p-8 text-center">
           <Lock className="mx-auto size-6 text-ink-soft" aria-hidden="true" />
-          <p className="mt-2 font-serif text-xl">Este diario es privado</p>
+          <p className="mt-2 text-xl">Este diario es privado</p>
           <p className="mt-1 text-ink-soft">
             {follow === 'pending'
               ? 'Tu solicitud está pendiente: cuando la acepte podrás ver sus entradas.'

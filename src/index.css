@@ -1,27 +1,22 @@
 @import 'tailwindcss';
 
-/* Paleta Bosque (tema oscuro). Los nombres vienen de la paleta anterior: cream = fondo, paper = tarjeta, clay = acento. */
+/* Paleta blanco y negro. Los nombres vienen de la paleta anterior: cream = fondo, paper = tarjeta, clay = acento (ahora negro). */
 @theme {
-  --color-cream: #0c1f19;
-  --color-paper: #153028;
-  --color-ink: #f4efe3;
-  --color-ink-soft: #a9c0b5;
-  --color-line: #1f4137;
+  --color-cream: #ffffff;
+  --color-paper: #fafafa;
+  --color-ink: #0a0a0a;
+  --color-ink-soft: #595959;
+  --color-line: #e5e5e5;
   /* Borde de campos de formulario: 3:1 sobre --color-paper (WCAG 1.4.11); --color-line es solo decorativo. */
-  --color-field: #6f9484;
-  --color-clay: #ff7a5c;
-  --color-clay-dark: #e8664a;
-  --color-clay-soft: #ff9c85;
-  /* Texto sobre fondos clay: el blanco no llega a 4,5:1 sobre el tomate. */
-  --color-on-clay: #0c1f19;
-  /* font-serif conserva el nombre de cuando los titulares eran Fraunces; ahora todo es Sora. */
-  --font-serif: 'Sora', system-ui, sans-serif;
-  --font-sans: 'Sora', system-ui, sans-serif;
-}
-
-/* Controles nativos (fechas, selects, scrollbars) en oscuro. */
-:root {
-  color-scheme: dark;
+  --color-field: #858585;
+  --color-clay: #0a0a0a;
+  --color-clay-dark: #333333;
+  --color-clay-soft: #404040;
+  --color-on-clay: #ffffff;
+  /* Errores y avisos: el acento es negro, así que necesitan su propio color. */
+  --color-error: #c62828;
+  /* Tipografía estándar del sistema (sin fuentes externas). */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
 }
 
 /* Anillo de foco visible para teclado en todo lo interactivo (los componentes no lo quitan). */

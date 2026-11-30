@@ -87,7 +87,7 @@ export default function EntryPage() {
         </div>
       )}
       <p className="text-sm text-ink-soft">{entry.cooked_on && formatDay(entry.cooked_on, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}</p>
-      <h2 className="mt-1 font-serif text-3xl font-medium leading-tight">{entry.title}</h2>
+      <h2 className="mt-1 text-3xl font-medium leading-tight">{entry.title}</h2>
       <div className="mt-3 flex items-center gap-3 text-sm text-ink-soft">
         {author && (
           <Link to={`/u/${author.username}`} className="flex items-center gap-2 hover:text-ink">
@@ -141,7 +141,7 @@ export default function EntryPage() {
 
       {recipe && (
         <section className="mt-10 rounded-xl border border-line bg-paper p-5">
-          <h3 className="font-serif text-xl font-medium">
+          <h3 className="text-xl font-medium">
             <Link to={`/r/${recipe.id}`} className="hover:underline">
               {recipe.title}
             </Link>
@@ -165,7 +165,7 @@ export default function EntryPage() {
           <button className={btnSecondary} onClick={remove} disabled={deleting}>
             {deleting ? 'Borrando…' : 'Borrar'}
           </button>
-          {error && <p role="alert" className="text-sm text-clay">{error}</p>}
+          {error && <p role="alert" className="text-sm text-error">{error}</p>}
         </div>
       )}
     </article>

@@ -64,7 +64,7 @@ export default function RecipePage() {
 
   return (
     <article>
-      <h2 className="font-serif text-3xl font-medium leading-tight">{recipe.title}</h2>
+      <h2 className="text-3xl font-medium leading-tight">{recipe.title}</h2>
       <p className="mt-1 text-sm text-ink-soft">
         {stats && stats.times > 0
           ? `Hecha ${stats.times} ${stats.times === 1 ? 'vez' : 'veces'} · ${stats.people} ${stats.people === 1 ? 'persona' : 'personas'}`
@@ -114,7 +114,7 @@ export default function RecipePage() {
       </section>
 
       <section className="mt-10" aria-labelledby="tus-veces">
-        <h3 id="tus-veces" className="font-serif text-xl font-medium">
+        <h3 id="tus-veces" className="text-xl font-medium">
           Tus veces{mine.length > 0 ? ` (${mine.length})` : ''}
         </h3>
         {mine.length === 0 ? (
@@ -129,7 +129,7 @@ export default function RecipePage() {
       </section>
 
       <section className="mt-10" aria-labelledby="otras-personas">
-        <h3 id="otras-personas" className="font-serif text-xl font-medium">
+        <h3 id="otras-personas" className="text-xl font-medium">
           Otras personas{others.length > 0 ? ` (${others.length})` : ''}
         </h3>
         <p className="mt-1 text-sm text-ink-soft">Solo lo que tú puedes ver.</p>

@@ -11,7 +11,7 @@ export default function FollowRequests() {
 
   return (
     <section className="mt-10 max-w-md" aria-labelledby="solicitudes">
-      <h3 id="solicitudes" className="font-serif text-lg font-medium">
+      <h3 id="solicitudes" className="text-lg font-medium">
         Solicitudes para seguirte ({requests.length})
       </h3>
       <ul className="mt-3 grid gap-3">
@@ -32,7 +32,7 @@ export default function FollowRequests() {
         ))}
       </ul>
       {answer.isError && (
-        <p role="alert" className="mt-2 text-sm text-clay">
+        <p role="alert" className="mt-2 text-sm text-error">
           No se pudo responder a la solicitud. Inténtalo de nuevo.
         </p>
       )}
