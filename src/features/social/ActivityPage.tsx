@@ -22,7 +22,7 @@ export default function ActivityPage() {
 
   return (
     <div>
-      <h2 className="font-serif text-2xl font-medium">Actividad</h2>
+      <h2 className="text-2xl font-medium">Actividad</h2>
       <p className="mt-1 text-sm text-ink-soft">Me gusta y comentarios en tus entradas.</p>
 
       <div className="mt-6">
@@ -30,7 +30,7 @@ export default function ActivityPage() {
         {isError && <ErrorState message="No se pudo cargar la actividad." onRetry={() => refetch()} />}
         {items?.length === 0 && (
           <div className="rounded-xl border border-dashed border-line p-8 text-center">
-            <p className="font-serif text-xl">Todavía no hay actividad</p>
+            <p className="text-xl">Todavía no hay actividad</p>
             <p className="mt-1 text-ink-soft">Cuando alguien dé me gusta o comente una entrada tuya, lo verás aquí.</p>
           </div>
         )}

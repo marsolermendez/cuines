@@ -20,7 +20,7 @@ export default function Timeline({ authorId }: { authorId: string }) {
   if (entries.length === 0) {
     return isMe ? (
       <div className="rounded-xl border border-dashed border-line p-8 text-center">
-        <p className="font-serif text-xl">Tu diario está vacío</p>
+        <p className="text-xl">Tu diario está vacío</p>
         <p className="mt-1 text-ink-soft">Cuenta lo último que has cocinado, con fotos y todo el relato.</p>
         <Link to="/new" className={`${btnPrimary} mt-4`}>
           Escribir la primera entrada
@@ -44,7 +44,7 @@ export default function Timeline({ authorId }: { authorId: string }) {
     <div className="grid gap-8">
       {months.map(({ month, items }) => (
         <section key={month}>
-          <h3 className="mb-3 font-serif text-lg font-medium text-ink-soft">{formatMonth(month)}</h3>
+          <h3 className="mb-3 text-lg font-medium text-ink-soft">{formatMonth(month)}</h3>
           <div className="grid gap-4">
             {items.map((e) => (
               <EntryCard key={e.id} entry={e} urls={urls} showVisibility={isMe && !e.shared} sharedBy={e.shared ? e.author_display_name : undefined} />

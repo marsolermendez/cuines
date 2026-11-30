@@ -69,7 +69,7 @@ export default function EntryCard({ entry, urls, showVisibility, sharedBy, autho
             </span>
           )}
         </p>
-        <h3 className="mt-1 font-serif text-xl font-medium">
+        <h3 className="mt-1 text-xl font-medium">
           <Link to={`/e/${entry.id}`} className="after:absolute after:inset-0">
             {entry.title}
           </Link>

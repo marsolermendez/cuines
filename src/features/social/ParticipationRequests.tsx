@@ -10,7 +10,7 @@ export default function ParticipationRequests() {
 
   return (
     <section className="mt-10 max-w-md" aria-labelledby="etiquetas">
-      <h3 id="etiquetas" className="font-serif text-lg font-medium">
+      <h3 id="etiquetas" className="text-lg font-medium">
         Te han etiquetado ({requests.length})
       </h3>
       <ul className="mt-3 grid gap-3">
@@ -34,7 +34,7 @@ export default function ParticipationRequests() {
         ))}
       </ul>
       {answer.isError && (
-        <p role="alert" className="mt-2 text-sm text-clay">
+        <p role="alert" className="mt-2 text-sm text-error">
           No se pudo responder. Inténtalo de nuevo.
         </p>
       )}

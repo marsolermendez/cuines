@@ -9,10 +9,10 @@ export default function Logo({ className = '' }: { className?: string }) {
           <rect x="8" y="33" width="8" height="5" rx="2.5" />
           <rect x="48" y="33" width="8" height="5" rx="2.5" />
         </g>
-        <path d="M12 28C12 19 52 19 52 28Z" className="fill-clay" />
+        <path d="M12 28C12 19 52 19 52 28Z" className="fill-ink-soft" />
         <path
           d="M32 51C36 54.5 38 58.5 32 62C26 58.5 28 54.5 32 51ZM21 52C24 55 25 58 21 60.5C17 58 18 55 21 52ZM43 52C46 55 47 58 43 60.5C39 58 40 55 43 52Z"
-          fill="#f6d58e"
+          fill="currentColor"
         />
       </svg>
       Cuines

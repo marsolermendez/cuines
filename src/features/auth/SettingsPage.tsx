@@ -55,7 +55,7 @@ export default function SettingsPage() {
 
   return (
     <div>
-      <h2 className="font-serif text-2xl font-medium">Ajustes</h2>
+      <h2 className="text-2xl font-medium">Ajustes</h2>
       <form onSubmit={save} className="mt-6 grid max-w-md gap-4">
         <div className="flex items-center gap-4">
           <Avatar profile={me} className="size-16" />
@@ -85,7 +85,7 @@ export default function SettingsPage() {
             Guardar
           </button>
           {status && (
-            <p role="status" className={`text-sm ${status.ok ? 'text-ink-soft' : 'text-clay'}`}>
+            <p role="status" className={`text-sm ${status.ok ? 'text-ink-soft' : 'text-error'}`}>
               {status.text}
             </p>
           )}

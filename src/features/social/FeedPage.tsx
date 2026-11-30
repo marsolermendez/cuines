@@ -23,7 +23,7 @@ export default function FeedPage() {
 
   return (
     <div>
-      <h2 className="font-serif text-2xl font-medium">Inicio</h2>
+      <h2 className="text-2xl font-medium">Inicio</h2>
       <div className="mt-4 flex items-start gap-2">
         <div className="min-w-0 flex-1">
           <PeopleSearch />
@@ -43,7 +43,7 @@ export default function FeedPage() {
         {isError && <ErrorState message="No se pudo cargar el inicio." onRetry={() => refetch()} />}
         {data && entries.length === 0 && (
           <div className="rounded-xl border border-dashed border-line p-8 text-center">
-            <p className="font-serif text-xl">Aquí verás lo que cocinan las personas a las que sigas</p>
+            <p className="text-xl">Aquí verás lo que cocinan las personas a las que sigas</p>
             <p className="mt-1 text-ink-soft">Busca a alguien por su nombre y sigue su diario.</p>
           </div>
         )}

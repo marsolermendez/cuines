@@ -61,7 +61,7 @@ export default function Comments({ entryId, entryAuthorId }: { entryId: string; 
 
   return (
     <section className="mt-10" aria-labelledby="comentarios">
-      <h3 id="comentarios" className="font-serif text-xl font-medium">
+      <h3 id="comentarios" className="text-xl font-medium">
         Comentarios{comments && comments.length > 0 ? ` (${comments.length})` : ''}
       </h3>
 
@@ -120,7 +120,7 @@ export default function Comments({ entryId, entryAuthorId }: { entryId: string; 
             {sending ? 'Enviando…' : 'Comentar'}
           </button>
           {error && (
-            <p role="alert" className="text-sm text-clay">
+            <p role="alert" className="text-sm text-error">
               {error}
             </p>
           )}
